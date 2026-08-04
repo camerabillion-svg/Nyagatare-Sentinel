@@ -1,0 +1,9 @@
+# Exclude Streamlit local secrets
+.streamlit/secrets.toml
+
+# Exclude large local video files
+*.mp4
+
+# Exclude python cache
+__pycache__/
+*.pyc
